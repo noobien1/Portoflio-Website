@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bhuvana Madha Pangkey — Portfolio</title>
+    <meta name="description" content="Portfolio of Bhuvana Madha Pangkey, a beginner front-end programmer from Indonesia." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- Page Transition Overlay -->
+    <div id="page-transition"></div>
+
+    <!-- Header -->
+    <header>
+      <nav>
+        <div class="nav-logo">BMP.</div>
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button id="darkModeToggle" aria-label="Toggle theme" title="Toggle light/dark mode"></button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- Hero Section -->
+      <section id="home" class="hero-section">
+        <div class="hero-content reveal-left">
+          <div class="hero-greeting">Available for projects</div>
+          <h1>
+            Hi, I'm <span class="gradient-text">Bhuvana</span><br>
+            Madha Pangkey
+          </h1>
+          <p class="tagline">
+            Boemi &mdash; <span>Front-End Developer</span><br>
+            Crafting clean &amp; beautiful web experiences.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#portfolio" class="cta-button btn-primary">
+              View My Work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn-secondary">
+              Contact Me
+            </a>
+          </div>
+        </div>
+        <div class="hero-image reveal-right">
+          <div class="hero-image-wrapper">
+            <img src="boem.jpg" alt="Bhuvana Madha Pangkey" />
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-section">
+        <h2 class="reveal">About Me</h2>
+        <div class="section-divider reveal"></div>
+        <p class="section-subtitle reveal">A little bit about who I am</p>
+        <div class="about-card reveal">
+          <p>
+            Halo! Nama saya <strong style="color: var(--primary-light)">Bhuvana Madha Pangkey</strong>, biasa dipanggil <strong style="color:var(--accent)">Boemi</strong>. 
+            Saya berumur 15 tahun dengan ketertarikan mendalam pada dunia coding yang dimulai sejak usia 14 tahun.
+            Saat ini saya fokus sebagai <em>Front-End Developer</em> dengan keahlian dasar dalam HTML, CSS, dan JavaScript.
+          </p>
+          <div class="skills-tags stagger">
+            <span class="skill-tag">⚡ HTML5</span>
+            <span class="skill-tag">🎨 CSS3</span>
+            <span class="skill-tag">🛠️ JavaScript</span>
+            <span class="skill-tag">📱 Responsive Design</span>
+            <span class="skill-tag">✨ UI/UX Basics</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio Sections -->
+      <section id="portfolio" class="portfolio-section-wrapper">
+        <h2 class="reveal">My Portfolio</h2>
+        <div class="section-divider reveal"></div>
+        <p class="section-subtitle reveal">Projects I've built &amp; things I love</p>
+        <div class="portfolio-grid stagger">
+
+          <!-- Project 1 -->
+          <div class="project">
+            <div class="project-image-wrap">
+              <img src="proyek.jpg" alt="Portfolio Project" />
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-body">
+              <h3>Project Yang Pernah Saya Buat</h3>
+              <p>Ini adalah salah satu proyek portfolio yang pernah saya buat menggunakan HTML, CSS, dan JavaScript.</p>
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">JS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project">
+            <div class="project-image-wrap">
+              <img src="burger1.jpg" alt="Burger Project" />
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-body">
+              <h3>Burger1 — Food Website</h3>
+              <p>Landing page produk makanan dengan desain yang menarik dan tampilan visual yang menggugah selera.</p>
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project">
+            <div class="project-image-wrap">
+              <img src="coffee1 (1).jpg" alt="Coffee Project" />
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-body">
+              <h3>Kopi — Coffee Shop Page</h3>
+              <p>Halaman produk minuman kopi dengan layout yang bersih, modern, dan elegan.</p>
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section">
+        <h2 class="reveal">Contact Me</h2>
+        <div class="section-divider reveal"></div>
+        <p class="section-subtitle reveal">Let's build something amazing together</p>
+        <div class="contact-card reveal">
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="e.g. john@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Write your message here..."></textarea>
+            </div>
+            <button type="submit">
+              Send Message
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            </button>
+          </form>
+          <div class="contact-info">
+            <div class="contact-info-item">
+              <span>📧</span>
+              <a href="mailto:boemi.pangkey09@gmail.com">boemi.pangkey09@gmail.com</a>
+            </div>
+            <div class="contact-info-item">
+              <span>📱</span>
+              <span>+62 899 011 7201</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-logo">BMP.</div>
+      <p>Bhuvana Madha Pangkey</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Bhuvana Madha Pangkey. All rights reserved.</p>
+    </footer>
+
+    <!-- Custom Modal -->
+    <div id="customModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-content">
+        <div class="modal-icon" id="modalIcon">✉️</div>
+        <h3 id="modalTitle">Notification</h3>
+        <p id="modalMessage">This is a message.</p>
+        <button id="closeModal">Got it!</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
